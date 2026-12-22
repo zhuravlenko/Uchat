@@ -1,3 +1,5 @@
+Innovation Campus project
+
 # Clover Chat
 
 Clover Chat is a client-server messaging app built with C# and .NET 8. It includes a Windows desktop client and a TCP server with a SQLite-backed store.
